@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tra cuối học kỳ 1 Toán 12 — Mã đề 2601</title>
+<style>
+:root{--m:#2E7D6B;--chu:#1E1A1B}
+*{box-sizing:border-box}
+body{margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:var(--chu);font:16px/1.45 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.khung{max-width:1080px;margin:0 auto;padding:0 16px}
+.dau{background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 88%,#000));color:color-mix(in srgb,var(--m) 24%,#000);padding:26px 0 22px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.dau h1{margin:0;font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.25}
+.dau p{margin:.35em 0 0}.dau p:empty{display:none}
+.tim{margin:18px 0 6px}.tim input{width:100%;font:inherit;padding:10px 14px;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);border-radius:12px;background:#fff}
+.nhom{margin:22px 0 6px;font-size:1.12rem;color:color-mix(in srgb,var(--m) 50%,#000)}
+.bai{display:grid;grid-template-columns:2.4em minmax(9em,1fr) auto;align-items:center;gap:8px 12px;background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:9px 12px;margin:8px 0}
+.so{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.88rem;font-weight:700;background:color-mix(in srgb,var(--m) 16%,#fff);color:color-mix(in srgb,var(--m) 50%,#000)}
+.ten{font-weight:700;overflow-wrap:anywhere}
+.nut{display:grid;grid-template-columns:repeat(4,122px);gap:6px}
+.n{display:flex;align-items:center;justify-content:center;gap:6px;min-height:37px;padding:6px 8px;border-radius:4px;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap}
+.n:hover{filter:brightness(1.12)}.n:focus-visible{outline:3px solid #111;outline-offset:2px}
+.bai-giang{background:#1C7378}.luyen-tap{background:#2C5D96}.lam-bai{background:#BA3A2C}.trinh-chieu{background:#8D3567}
+.trong{visibility:hidden}
+[hidden]{display:none!important}
+footer{text-align:center;color:#566;padding:22px 0 30px;font-size:.93rem}
+@media(max-width:860px){.bai{grid-template-columns:2.2em 1fr}.nut{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.nut{grid-template-columns:1fr 1fr}.n{min-height:44px}.trong{display:none}}
+</style>
+</head>
+<body>
+<header class="dau"><div class="khung"><h1>Kiểm tra cuối học kỳ 1 Toán 12 — Mã đề 2601</h1><p>Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh · Năm học 2026–2027 · 90 phút</p></div></header>
+<main class="khung">
+<div class="tim" hidden><input type="search" placeholder="Tìm đề theo tên…" aria-label="Tìm đề"></div>
+<div class="bai"><span class="so">1</span><div class="ten">ĐỀ CUỐI HỌC KỲ 1 TOÁN 12 — MÃ ĐỀ 2601</div><div class="nut"><span class="n trong"></span><span class="n trong"></span><a class="n lam-bai" href="de/de-2601-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><span class="n trong"></span></div></div>
+<p id="khong" hidden>Không có đề nào khớp.</p>
+</main>
+<footer></footer>
+<script id="du-lieu" type="application/json">{"tieu_de": "Kiểm tra cuối học kỳ 1 Toán 12 — Mã đề 2601", "phu_de": "Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh · Năm học 2026–2027 · 90 phút", "chan_trang": "", "mau": "#2E7D6B", "de": [{"ma": "de-2601", "ten": "ĐỀ CUỐI HỌC KỲ 1 TOÁN 12 — MÃ ĐỀ 2601", "ban": ["lam-bai"]}]}</script>
+<script>
+(function(){
+  var b=[].slice.call(document.querySelectorAll('.bai')),t=document.querySelector('.tim');
+  if(b.length<9)return; t.hidden=false;
+  function g(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase()}
+  t.firstChild.addEventListener('input',function(){
+    var q=g(this.value.trim()),n=0;
+    b.forEach(function(x){var ok=g(x.children[1].textContent).indexOf(q)>=0;x.hidden=!ok;n+=ok});
+    document.querySelectorAll('.nhom').forEach(function(h){var x=h.nextElementSibling,c=false;while(x&&x.className==='bai'){c=c||!x.hidden;x=x.nextElementSibling}h.hidden=!c});
+    document.getElementById('khong').hidden=n>0;
+  });
+})();
+</script>
+</body>
+</html>
